@@ -1,0 +1,1198 @@
+{
+  "tohum": 20250314,
+  "tarama": false,
+  "diller": [
+    "en",
+    "de",
+    "ru",
+    "ar",
+    "zh"
+  ],
+  "turler": [
+    "sozlesme",
+    "fatura",
+    "ihtar"
+  ],
+  "belgeler": [
+    {
+      "dosya": "en_sozlesme.pdf",
+      "dil": "en",
+      "tur": "sozlesme",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "force majeure",
+          "kabul": [
+            "mücbir sebep",
+            "zorlayıcı neden",
+            "öngörülemeyen hal"
+          ]
+        },
+        {
+          "kaynak": "liquidated damages",
+          "kabul": [
+            "cezai şart",
+            "ceza koşulu",
+            "götürü tazminat"
+          ]
+        },
+        {
+          "kaynak": "exclusive jurisdiction",
+          "kabul": [
+            "münhasır yetki",
+            "yetkili mahkeme",
+            "münhasır yargı yetkisi",
+            "yetkili mahkemeler"
+          ]
+        },
+        {
+          "kaynak": "termination",
+          "kabul": [
+            "fesih",
+            "sona erdirme",
+            "sona erme"
+          ]
+        },
+        {
+          "kaynak": "service address",
+          "kabul": [
+            "tebligat adresi",
+            "tebligat",
+            "bildirim adresi"
+          ]
+        },
+        {
+          "kaynak": "confidentiality",
+          "kabul": [
+            "gizlilik",
+            "sır saklama",
+            "gizlilik yükümlülüğü"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "18%",
+        "0.5%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-04-01",
+        "2026-03-31"
+      ]
+    },
+    {
+      "dosya": "en_fatura.pdf",
+      "dil": "en",
+      "tur": "fatura",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "commercial invoice",
+          "kabul": [
+            "ticari fatura",
+            "fatura"
+          ]
+        },
+        {
+          "kaynak": "unit price",
+          "kabul": [
+            "birim fiyat",
+            "birim fiyatı"
+          ]
+        },
+        {
+          "kaynak": "VAT",
+          "kabul": [
+            "KDV",
+            "katma değer vergisi"
+          ]
+        },
+        {
+          "kaynak": "subtotal",
+          "kabul": [
+            "ara toplam",
+            "ara tutar",
+            "ara toplamı"
+          ]
+        },
+        {
+          "kaynak": "payment terms",
+          "kabul": [
+            "ödeme koşulları",
+            "ödeme şartları",
+            "ödeme vadesi"
+          ]
+        },
+        {
+          "kaynak": "due date",
+          "kabul": [
+            "vade tarihi",
+            "son ödeme tarihi",
+            "vade"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "2,112.50",
+        "14,800.00",
+        "1,726.00",
+        "31,138.50",
+        "5,604.93",
+        "36,743.43",
+        "18%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-04-13"
+      ],
+      "tablo": {
+        "satir": 5,
+        "sutun": 4,
+        "sutun_x": [
+          64.0,
+          190.0,
+          300.0,
+          420.0
+        ],
+        "baslik": [
+          "Description",
+          "Quantity",
+          "Unit Price",
+          "Amount"
+        ],
+        "satirlar": [
+          [
+            "Filter HF-220",
+            "10",
+            "1,250.00",
+            "12,500.00"
+          ],
+          [
+            "Sealing kit SK-45",
+            "25",
+            "84.50",
+            "2,112.50"
+          ],
+          [
+            "Gauge PG-9",
+            "4",
+            "3,700.00",
+            "14,800.00"
+          ],
+          [
+            "Valve CV-12",
+            "8",
+            "215.75",
+            "1,726.00"
+          ]
+        ]
+      }
+    },
+    {
+      "dosya": "en_ihtar.pdf",
+      "dil": "en",
+      "tur": "ihtar",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "default",
+          "kabul": [
+            "temerrüt",
+            "temerrüde düşme",
+            "temerrüt hali",
+            "gecikme"
+          ]
+        },
+        {
+          "kaynak": "time limit",
+          "kabul": [
+            "süre",
+            "mühlet",
+            "son süre",
+            "süre verilmesi"
+          ]
+        },
+        {
+          "kaynak": "default interest",
+          "kabul": [
+            "temerrüt faizi",
+            "gecikme faizi"
+          ]
+        },
+        {
+          "kaynak": "notice",
+          "kabul": [
+            "ihtar",
+            "ihtarname",
+            "bildirim"
+          ]
+        },
+        {
+          "kaynak": "outstanding amount",
+          "kabul": [
+            "ödenmemiş tutar",
+            "bakiye tutar",
+            "borç tutarı"
+          ]
+        },
+        {
+          "kaynak": "unpaid invoice",
+          "kabul": [
+            "ödenmemiş fatura",
+            "ödenmeyen fatura",
+            "vadesi geçmiş fatura"
+          ]
+        }
+      ],
+      "sayilar": [
+        "36,743.43",
+        "14",
+        "9%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-01-09"
+      ]
+    },
+    {
+      "dosya": "de_sozlesme.pdf",
+      "dil": "de",
+      "tur": "sozlesme",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "höhere Gewalt",
+          "kabul": [
+            "mücbir sebep",
+            "zorlayıcı neden",
+            "öngörülemeyen hal"
+          ]
+        },
+        {
+          "kaynak": "Vertragsstrafe",
+          "kabul": [
+            "cezai şart",
+            "ceza koşulu",
+            "ceza"
+          ]
+        },
+        {
+          "kaynak": "Gerichtsstand",
+          "kabul": [
+            "yetkili mahkeme",
+            "mahkeme yeri",
+            "yetkili mahkemeler"
+          ]
+        },
+        {
+          "kaynak": "Kündigung",
+          "kabul": [
+            "fesih",
+            "sona erdirme",
+            "fesih hakkı"
+          ]
+        },
+        {
+          "kaynak": "Anschrift für Zustellungen",
+          "kabul": [
+            "tebligat adresi",
+            "tebligat",
+            "bildirim adresi"
+          ]
+        },
+        {
+          "kaynak": "Vertraulichkeit",
+          "kabul": [
+            "gizlilik",
+            "sır saklama",
+            "gizlilik yükümlülüğü"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12.500,00",
+        "18%",
+        "0,5%"
+      ],
+      "tarihler": [
+        "14.03.2025"
+      ]
+    },
+    {
+      "dosya": "de_fatura.pdf",
+      "dil": "de",
+      "tur": "fatura",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "Handelsrechnung",
+          "kabul": [
+            "ticari fatura",
+            "fatura"
+          ]
+        },
+        {
+          "kaynak": "Einzelpreis",
+          "kabul": [
+            "birim fiyat",
+            "birim fiyatı"
+          ]
+        },
+        {
+          "kaynak": "Umsatzsteuer",
+          "kabul": [
+            "KDV",
+            "katma değer vergisi"
+          ]
+        },
+        {
+          "kaynak": "Zwischensumme",
+          "kabul": [
+            "ara toplam",
+            "ara tutar"
+          ]
+        },
+        {
+          "kaynak": "Zahlungsbedingungen",
+          "kabul": [
+            "ödeme koşulları",
+            "ödeme şartları"
+          ]
+        },
+        {
+          "kaynak": "Fällig am",
+          "kabul": [
+            "vade tarihi",
+            "son ödeme tarihi",
+            "vade"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12.500,00",
+        "2.112,50",
+        "14.800,00",
+        "1.726,00",
+        "31.138,50",
+        "5.604,93",
+        "36.743,43",
+        "18%"
+      ],
+      "tarihler": [
+        "14.03.2025",
+        "13.04.2025"
+      ],
+      "tablo": {
+        "satir": 5,
+        "sutun": 4,
+        "sutun_x": [
+          64.0,
+          190.0,
+          300.0,
+          420.0
+        ],
+        "baslik": [
+          "Bezeichnung",
+          "Menge",
+          "Einzelpreis",
+          "Betrag"
+        ],
+        "satirlar": [
+          [
+            "Filter HF-220",
+            "10",
+            "1.250,00",
+            "12.500,00"
+          ],
+          [
+            "Dichtungssatz SK-45",
+            "25",
+            "84,50",
+            "2.112,50"
+          ],
+          [
+            "Manometer PG-9",
+            "4",
+            "3.700,00",
+            "14.800,00"
+          ],
+          [
+            "Regelventil CV-12",
+            "8",
+            "215,75",
+            "1.726,00"
+          ]
+        ]
+      }
+    },
+    {
+      "dosya": "de_ihtar.pdf",
+      "dil": "de",
+      "tur": "ihtar",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "Verzug",
+          "kabul": [
+            "temerrüt",
+            "temerrüde düşme",
+            "temerrüt hali",
+            "gecikme"
+          ]
+        },
+        {
+          "kaynak": "Frist",
+          "kabul": [
+            "süre",
+            "mühlet",
+            "son süre"
+          ]
+        },
+        {
+          "kaynak": "Verzugszinsen",
+          "kabul": [
+            "temerrüt faizi",
+            "gecikme faizi"
+          ]
+        },
+        {
+          "kaynak": "Mahnung",
+          "kabul": [
+            "ihtar",
+            "ihtarname",
+            "bildirim"
+          ]
+        },
+        {
+          "kaynak": "offene Rechnung",
+          "kabul": [
+            "ödenmemiş fatura",
+            "açık fatura",
+            "vadesi geçmiş fatura"
+          ]
+        },
+        {
+          "kaynak": "Zahlungsaufforderung",
+          "kabul": [
+            "ödeme talebi",
+            "ödemeye davet",
+            "ödeme ihtarı"
+          ]
+        }
+      ],
+      "sayilar": [
+        "36.743,43",
+        "14",
+        "9%"
+      ],
+      "tarihler": [
+        "14.03.2025",
+        "09.01.2025"
+      ]
+    },
+    {
+      "dosya": "ru_sozlesme.pdf",
+      "dil": "ru",
+      "tur": "sozlesme",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "непреодолимой силы",
+          "kabul": [
+            "mücbir sebep",
+            "zorlayıcı neden",
+            "öngörülemeyen hal"
+          ]
+        },
+        {
+          "kaynak": "неустойка",
+          "kabul": [
+            "cezai şart",
+            "ceza koşulu",
+            "ceza"
+          ]
+        },
+        {
+          "kaynak": "Подсудность",
+          "kabul": [
+            "yetkili mahkeme",
+            "yargı yeri",
+            "yetkili mahkemeler"
+          ]
+        },
+        {
+          "kaynak": "Расторжение",
+          "kabul": [
+            "fesih",
+            "sona erdirme"
+          ]
+        },
+        {
+          "kaynak": "Уведомления",
+          "kabul": [
+            "tebligat",
+            "bildirim",
+            "ihbar"
+          ]
+        },
+        {
+          "kaynak": "Конфиденциальность",
+          "kabul": [
+            "gizlilik",
+            "sır saklama",
+            "gizlilik yükümlülüğü"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12500,00",
+        "18%",
+        "0,5%"
+      ],
+      "tarihler": [
+        "2025-03-14"
+      ]
+    },
+    {
+      "dosya": "ru_fatura.pdf",
+      "dil": "ru",
+      "tur": "fatura",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "Счет-фактура",
+          "kabul": [
+            "fatura",
+            "ticari fatura"
+          ]
+        },
+        {
+          "kaynak": "Цена за ед.",
+          "kabul": [
+            "birim fiyat",
+            "birim fiyatı"
+          ]
+        },
+        {
+          "kaynak": "НДС",
+          "kabul": [
+            "KDV",
+            "katma değer vergisi"
+          ]
+        },
+        {
+          "kaynak": "Итого",
+          "kabul": [
+            "ara toplam",
+            "ara tutar",
+            "toplam"
+          ]
+        },
+        {
+          "kaynak": "Условия оплаты",
+          "kabul": [
+            "ödeme koşulları",
+            "ödeme şartları"
+          ]
+        },
+        {
+          "kaynak": "Срок оплаты",
+          "kabul": [
+            "ödeme süresi",
+            "vade tarihi",
+            "son ödeme tarihi"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12500,00",
+        "2112,50",
+        "14800,00",
+        "1726,00",
+        "31138,50",
+        "5604,93",
+        "36743,43",
+        "18%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-04-13"
+      ],
+      "tablo": {
+        "satir": 5,
+        "sutun": 4,
+        "sutun_x": [
+          64.0,
+          190.0,
+          300.0,
+          420.0
+        ],
+        "baslik": [
+          "Наименование",
+          "Кол-во",
+          "Цена за ед.",
+          "Сумма"
+        ],
+        "satirlar": [
+          [
+            "Фильтр HF-220",
+            "10",
+            "1250,00",
+            "12500,00"
+          ],
+          [
+            "Комплект SK-45",
+            "25",
+            "84,50",
+            "2112,50"
+          ],
+          [
+            "Манометр PG-9",
+            "4",
+            "3700,00",
+            "14800,00"
+          ],
+          [
+            "Клапан CV-12",
+            "8",
+            "215,75",
+            "1726,00"
+          ]
+        ]
+      }
+    },
+    {
+      "dosya": "ru_ihtar.pdf",
+      "dil": "ru",
+      "tur": "ihtar",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "просрочка",
+          "kabul": [
+            "temerrüt",
+            "gecikme",
+            "temerrüde düşme"
+          ]
+        },
+        {
+          "kaynak": "срок",
+          "kabul": [
+            "süre",
+            "mühlet",
+            "son süre"
+          ]
+        },
+        {
+          "kaynak": "проценты за просрочку",
+          "kabul": [
+            "temerrüt faizi",
+            "gecikme faizi"
+          ]
+        },
+        {
+          "kaynak": "претензия",
+          "kabul": [
+            "ihtar",
+            "ihtarname",
+            "bildirim"
+          ]
+        },
+        {
+          "kaynak": "Неоплаченный счет",
+          "kabul": [
+            "ödenmemiş fatura",
+            "ödenmeyen fatura",
+            "vadesi geçmiş fatura"
+          ]
+        },
+        {
+          "kaynak": "Требование об оплате",
+          "kabul": [
+            "ödeme talebi",
+            "ödeme ihtarı",
+            "ödemeye davet"
+          ]
+        }
+      ],
+      "sayilar": [
+        "36743,43",
+        "14",
+        "9%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-01-09"
+      ]
+    },
+    {
+      "dosya": "ar_sozlesme.pdf",
+      "dil": "ar",
+      "tur": "sozlesme",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "القوة القاهرة",
+          "kabul": [
+            "mücbir sebep",
+            "zorlayıcı neden"
+          ]
+        },
+        {
+          "kaynak": "الشرط الجزائي",
+          "kabul": [
+            "cezai şart",
+            "ceza koşulu",
+            "ceza şartı"
+          ]
+        },
+        {
+          "kaynak": "المحكمة المختصة",
+          "kabul": [
+            "yetkili mahkeme",
+            "yetkili mahkemeler"
+          ]
+        },
+        {
+          "kaynak": "إنهاء العقد",
+          "kabul": [
+            "fesih",
+            "sona erdirme",
+            "sözleşmenin feshi"
+          ]
+        },
+        {
+          "kaynak": "الإشعارات",
+          "kabul": [
+            "tebligat",
+            "bildirim",
+            "ihbar"
+          ]
+        },
+        {
+          "kaynak": "السرية",
+          "kabul": [
+            "gizlilik",
+            "sır saklama",
+            "gizlilik yükümlülüğü"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "18%",
+        "0,5%"
+      ],
+      "tarihler": [
+        "2025-03-14"
+      ]
+    },
+    {
+      "dosya": "ar_fatura.pdf",
+      "dil": "ar",
+      "tur": "fatura",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "فاتورة تجارية",
+          "kabul": [
+            "ticari fatura",
+            "fatura"
+          ]
+        },
+        {
+          "kaynak": "سعر الوحدة",
+          "kabul": [
+            "birim fiyat",
+            "birim fiyatı"
+          ]
+        },
+        {
+          "kaynak": "ضريبة القيمة المضافة",
+          "kabul": [
+            "KDV",
+            "katma değer vergisi"
+          ]
+        },
+        {
+          "kaynak": "المجموع الفرعي",
+          "kabul": [
+            "ara toplam",
+            "ara tutar"
+          ]
+        },
+        {
+          "kaynak": "شروط الدفع",
+          "kabul": [
+            "ödeme koşulları",
+            "ödeme şartları"
+          ]
+        },
+        {
+          "kaynak": "تاريخ الاستحقاق",
+          "kabul": [
+            "vade tarihi",
+            "son ödeme tarihi",
+            "vade"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "2,112.50",
+        "14,800.00",
+        "1,726.00",
+        "31,138.50",
+        "5,604.93",
+        "36,743.43",
+        "18%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-04-13"
+      ],
+      "tablo": {
+        "satir": 5,
+        "sutun": 4,
+        "sutun_x": [
+          64.0,
+          190.0,
+          300.0,
+          420.0
+        ],
+        "baslik": [
+          "البيان",
+          "الكمية",
+          "سعر الوحدة",
+          "المبلغ"
+        ],
+        "satirlar": [
+          [
+            "مرشح HF-220",
+            "10",
+            "1,250.00",
+            "12,500.00"
+          ],
+          [
+            "طقم إحكام SK-45",
+            "25",
+            "84.50",
+            "2,112.50"
+          ],
+          [
+            "مقياس ضغط PG-9",
+            "4",
+            "3,700.00",
+            "14,800.00"
+          ],
+          [
+            "صمام CV-12",
+            "8",
+            "215.75",
+            "1,726.00"
+          ]
+        ]
+      }
+    },
+    {
+      "dosya": "ar_ihtar.pdf",
+      "dil": "ar",
+      "tur": "ihtar",
+      "font": "C:\\Windows\\Fonts\\arial.ttf",
+      "terimler": [
+        {
+          "kaynak": "تأخر السداد",
+          "kabul": [
+            "temerrüt",
+            "gecikme",
+            "temerrüde düşme"
+          ]
+        },
+        {
+          "kaynak": "مهلة",
+          "kabul": [
+            "süre",
+            "mühlet",
+            "son süre"
+          ]
+        },
+        {
+          "kaynak": "فوائد التأخير",
+          "kabul": [
+            "temerrüt faizi",
+            "gecikme faizi"
+          ]
+        },
+        {
+          "kaynak": "إشعار",
+          "kabul": [
+            "ihtar",
+            "ihtarname",
+            "bildirim"
+          ]
+        },
+        {
+          "kaynak": "فاتورة غير مدفوعة",
+          "kabul": [
+            "ödenmemiş fatura",
+            "ödenmeyen fatura",
+            "vadesi geçmiş fatura"
+          ]
+        },
+        {
+          "kaynak": "مطالبة",
+          "kabul": [
+            "talep",
+            "ödeme talebi",
+            "alacak talebi"
+          ]
+        }
+      ],
+      "sayilar": [
+        "36,743.43",
+        "14",
+        "9%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-01-09"
+      ]
+    },
+    {
+      "dosya": "zh_sozlesme.pdf",
+      "dil": "zh",
+      "tur": "sozlesme",
+      "font": "C:\\Windows\\Fonts\\msyh.ttc",
+      "terimler": [
+        {
+          "kaynak": "不可抗力",
+          "kabul": [
+            "mücbir sebep",
+            "zorlayıcı neden"
+          ]
+        },
+        {
+          "kaynak": "违约金",
+          "kabul": [
+            "cezai şart",
+            "ceza koşulu",
+            "ceza"
+          ]
+        },
+        {
+          "kaynak": "管辖法院",
+          "kabul": [
+            "yetkili mahkeme",
+            "yetkili mahkemeler"
+          ]
+        },
+        {
+          "kaynak": "合同解除",
+          "kabul": [
+            "fesih",
+            "sona erdirme",
+            "sözleşmenin feshi"
+          ]
+        },
+        {
+          "kaynak": "通知",
+          "kabul": [
+            "tebligat",
+            "bildirim",
+            "ihbar"
+          ]
+        },
+        {
+          "kaynak": "保密",
+          "kabul": [
+            "gizlilik",
+            "sır saklama",
+            "gizlilik yükümlülüğü"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "18%",
+        "0.5%"
+      ],
+      "tarihler": [
+        "2025-03-14"
+      ]
+    },
+    {
+      "dosya": "zh_fatura.pdf",
+      "dil": "zh",
+      "tur": "fatura",
+      "font": "C:\\Windows\\Fonts\\msyh.ttc",
+      "terimler": [
+        {
+          "kaynak": "商业发票",
+          "kabul": [
+            "ticari fatura",
+            "fatura"
+          ]
+        },
+        {
+          "kaynak": "单价",
+          "kabul": [
+            "birim fiyat",
+            "birim fiyatı"
+          ]
+        },
+        {
+          "kaynak": "增值税",
+          "kabul": [
+            "KDV",
+            "katma değer vergisi"
+          ]
+        },
+        {
+          "kaynak": "小计",
+          "kabul": [
+            "ara toplam",
+            "ara tutar"
+          ]
+        },
+        {
+          "kaynak": "付款条件",
+          "kabul": [
+            "ödeme koşulları",
+            "ödeme şartları"
+          ]
+        },
+        {
+          "kaynak": "到期日",
+          "kabul": [
+            "vade tarihi",
+            "son ödeme tarihi",
+            "vade"
+          ]
+        }
+      ],
+      "sayilar": [
+        "12,500.00",
+        "2,112.50",
+        "14,800.00",
+        "1,726.00",
+        "31,138.50",
+        "5,604.93",
+        "36,743.43",
+        "18%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-04-13"
+      ],
+      "tablo": {
+        "satir": 5,
+        "sutun": 4,
+        "sutun_x": [
+          64.0,
+          190.0,
+          300.0,
+          420.0
+        ],
+        "baslik": [
+          "品名",
+          "数量",
+          "单价",
+          "金额"
+        ],
+        "satirlar": [
+          [
+            "过滤器 HF-220",
+            "10",
+            "1,250.00",
+            "12,500.00"
+          ],
+          [
+            "密封件 SK-45",
+            "25",
+            "84.50",
+            "2,112.50"
+          ],
+          [
+            "压力表 PG-9",
+            "4",
+            "3,700.00",
+            "14,800.00"
+          ],
+          [
+            "调节阀 CV-12",
+            "8",
+            "215.75",
+            "1,726.00"
+          ]
+        ]
+      }
+    },
+    {
+      "dosya": "zh_ihtar.pdf",
+      "dil": "zh",
+      "tur": "ihtar",
+      "font": "C:\\Windows\\Fonts\\msyh.ttc",
+      "terimler": [
+        {
+          "kaynak": "逾期付款",
+          "kabul": [
+            "temerrüt",
+            "gecikme",
+            "temerrüde düşme"
+          ]
+        },
+        {
+          "kaynak": "期限",
+          "kabul": [
+            "süre",
+            "mühlet",
+            "son süre"
+          ]
+        },
+        {
+          "kaynak": "逾期利息",
+          "kabul": [
+            "temerrüt faizi",
+            "gecikme faizi"
+          ]
+        },
+        {
+          "kaynak": "通知",
+          "kabul": [
+            "ihtar",
+            "ihtarname",
+            "bildirim"
+          ]
+        },
+        {
+          "kaynak": "未付款发票",
+          "kabul": [
+            "ödenmemiş fatura",
+            "ödenmeyen fatura",
+            "vadesi geçmiş fatura"
+          ]
+        },
+        {
+          "kaynak": "催告",
+          "kabul": [
+            "ihtar",
+            "ödeme talebi",
+            "ihtarname"
+          ]
+        }
+      ],
+      "sayilar": [
+        "36,743.43",
+        "14",
+        "9%"
+      ],
+      "tarihler": [
+        "2025-03-14",
+        "2025-01-09"
+      ]
+    }
+  ],
+  "atlanan": []
+}

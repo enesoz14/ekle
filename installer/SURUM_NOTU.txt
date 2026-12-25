@@ -1,0 +1,8 @@
+• Dilekçedeki numaralı ekleri ve delil listesini bulur; numara tekrarı ya da atlaması varsa size sorar.
+• Dosya klasöründeki belgeleri eklerle eşleştirir, güven oranını ve gerekçesini gösterir.
+• Dilekçede anılmayan belgeleri ayrıca listeler; isterseniz yeni ek olarak eklersiniz.
+• PDF, Word, UDF, resim, e-posta ve ZIP okur; taranmış belgelerdeki yazıyı tanır, eğik sayfayı düzeltir.
+• Her eke kırmızı ek numarasını basar; fihristli tek PDF ya da sıralı ayrı PDF'ler üretir.
+• UYAP sınırına göre ekleri en fazla 5 dosyaya böler; her dosya 10 MB'ın altında kalır.
+• Belgeler bilgisayarınızda işlenir. Yalnız siz bir yapay zekâ uygulaması bağlayıp onay verirseniz metin ona gider.
+Kurulum dosyası imzasızdır: Windows SmartScreen uyarısında "Ek bilgi" > "Yine de çalıştır" seçin.

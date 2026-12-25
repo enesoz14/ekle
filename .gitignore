@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Derleme çıktıları
+build/
+dist/
+installer/*.exe
+installer/*.dmg
+
+# Uygulamanın yerelde ürettikleri
+logs/
+*.log
+_calisma/
+EKLE_Cikti/
+ayarlar.json
+ekle_oturum.json
+test_workspace/
+
+# Düzenleyici ve işletim sistemi dosyaları
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

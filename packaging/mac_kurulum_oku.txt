@@ -1,0 +1,38 @@
+EKLE: Mac kurulumu
+EKLE'yi başka bir yapay zekâ uygulamasına bağlamadıkça belgeleriniz bilgisayarınızdan dışarı gönderilmez.
+
+A) Mac'iniz uygun mu? Intel ve Apple işlemcili Mac'ler olur (yaklaşık 2017 ve sonrası modeller).
+   macOS 13 ya da daha yenisi gerekir (elma simgesi → "Bu Mac Hakkında"). Diskte en az 15 GB boş yer olsun.
+
+B) EKLE'yi kurun
+1. İndirdiğiniz .dmg dosyasına çift tıklayın.
+2. Açılan pencerede EKLE simgesini "Applications" klasörünün üstüne sürükleyin.
+3. EKLE'yi "Uygulamalar" klasöründen açın. Açılan .dmg penceresinden açmayın.
+
+C) İlk açılışta Mac sizi durdurur (bir kez olur)
+4. "EKLE açılmadı" uyarısında "Bitti"ye basın. "Çöp Sepeti'ne Taşı"ya basmayın.
+5. Elma simgesi → "Sistem Ayarları" → "Gizlilik ve Güvenlik". En aşağı inin.
+6. "EKLE" yazan satırın yanındaki "Yine de Aç"a basın. Sorulursa Mac parolanızı girin.
+   (Bunun nedeni EKLE'nin Apple'a kayıtlı imzası olmamasıdır.)
+
+D) Klasör izinleri
+7. "EKLE, Belgeler (Masaüstü, İndirilenler) klasörüne erişmek istiyor" sorusunda "İzin Ver" deyin.
+   Yanlışlıkla reddettiyseniz: Gizlilik ve Güvenlik → "Dosyalar ve Klasörler" → EKLE.
+
+E) Yapay zekâ (önerilir; kurmasanız da EKLE çalışır. macOS 14 ister, Intel işlemcide yavaştır.)
+8. EKLE ilk açılışta Ollama'yı indirip kurmayı önerir: "İndir ve kur"a basın.
+   (Elle kurmak isterseniz "İndirme sayfasını aç"a basın; indirdiğiniz Ollama'yı "Uygulamalar"a sürükleyin.)
+9. EKLE'yi kapatmanız gerekmez: ardından yaklaşık 6 GB'lık bileşeni kendisi indirir.
+10. İnternete bağlı kalın; 10–30 dakika sürebilir. İlerleme EKLE penceresinin solunda görünür.
+
+F) Word dosyaları (.docx, .doc) için LibreOffice (ücretsiz)
+11. https://www.libreoffice.org/download adresinden Mac'inize uygun sürümü kurun.
+12. LibreOffice'i bir kez açıp kapatın. Sonra EKLE'yi yeniden açın.
+    Kurmazsanız Word ekleri düz yazı olarak alınır; antet, imza ve kaşe görünmez.
+
+G) Yeni sürüm: EKLE Mac'te kendini güncellemez; yeni dosyayı indirip eskisinin üzerine sürükleyin.
+
+H) Kaldırma: EKLE'yi "Uygulamalar"dan Çöp Sepeti'ne sürükleyin.
+    Ayarları da silmek için: Finder → "Git" → "Klasöre Git" → ~/Library/Application Support/EKLE
+    ve ~/Library/Logs/EKLE klasörlerini silin. Ollama ve LibreOffice ayrıca silinir.
+    Hazırladığınız ek dosyaları silinmez.

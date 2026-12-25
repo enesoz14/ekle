@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SIRA3I I4 (KUSUR-32): işaretli onay kutusunun içindeki beyaz ✓ (QSS `image:` ile çizilir). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <path d="M3.6 8.5 L6.5 11.3 L12.4 4.8" fill="none" stroke="#FFFFFF" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

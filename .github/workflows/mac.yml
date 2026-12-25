@@ -1,0 +1,111 @@
+name: Mac derlemesi
+
+# Yalnız `mac` dalına push ya da elle tetikleme. Gerçek müvekkil verisi kullanılmaz (depoda yoktur).
+# Commit iletisinde [yalniz-test] derlemeyi, [yalniz-derle] testleri atlar (Mac dakikaları kotadan on kat düşer).
+# [deneme] ile derlenen kopya 0.9 yazar (depodaki src/version.py 1.0 kalır; DMG adı EKLE_0.9_mac.dmg olur).
+on:
+  push:
+    branches: [mac]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Aynı dalda yeni gönderim, süren eski çalıştırmayı iptal eder.
+concurrency:
+  group: mac-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  derle:
+    if: ${{ !contains(github.event.head_commit.message, '[yalniz-test]') }}
+    runs-on: macos-15          # Apple Silicon; Intel dilimi Rosetta ile
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deneme kopyası sürümü (0.9)
+        if: ${{ contains(github.event.head_commit.message, '[deneme]') }}
+        run: |
+          sed -i '' 's/^APP_VERSION = "[^"]*"/APP_VERSION = "0.9"/' src/version.py
+          grep -q '^APP_VERSION = "0.9"' src/version.py
+      - name: Python 3.12.10 (python.org, universal2)
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/python.pkg" https://www.python.org/ftp/python/3.12.10/python-3.12.10-macos11.pkg
+          pkgutil --check-signature "$RUNNER_TEMP/python.pkg" | tee "$RUNNER_TEMP/imza.txt"
+          grep -q "Developer ID Installer: Python Software Foundation" "$RUNNER_TEMP/imza.txt"
+          sudo installer -pkg "$RUNNER_TEMP/python.pkg" -target /
+      - name: Araçlar
+        run: brew install micromamba dylibbundler
+      - name: Derle, birleştir, imzala, dene, DMG üret
+        env:
+          EKLE_MAC_AYRI: ${{ vars.EKLE_MAC_AYRI }}     # 1: iki ayrı DMG (birleştirme yürümezse)
+        run: bash packaging/build_mac.sh
+      - name: Ollama'yı uygulamanın kendisi indirip kurabiliyor mu ("İndir ve kur")
+        timeout-minutes: 10
+        run: dist/EKLE.app/Contents/MacOS/EKLE --ollama-kur
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: EKLE-mac
+          path: installer/*.dmg
+          if-no-files-found: ignore
+          retention-days: 5
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: mac-ekran-goruntuleri
+          path: ekran/*.png
+          if-no-files-found: ignore
+          retention-days: 5
+
+  intel_deneme:
+    needs: derle
+    runs-on: macos-15-intel    # gerçek Intel işlemci
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.10"
+      - uses: actions/download-artifact@v4
+        with:
+          name: EKLE-mac
+          path: dmg
+      - name: Deneme bağımlılıkları (yalnız denetim betikleri için)
+        run: python -m pip install --no-deps $(grep -iE "^(pymupdf|pillow)==" packaging/mac_kilit.txt)
+      - name: DMG'yi bağla, uygulamayı kopyala, dene
+        run: |
+          DMG=$(ls dmg/*_mac.dmg dmg/*_intel.dmg 2>/dev/null | head -1)
+          hdiutil attach "$DMG" -nobrowse -mountpoint "$RUNNER_TEMP/bagli"
+          cp -R "$RUNNER_TEMP/bagli/EKLE.app" "$RUNNER_TEMP/EKLE.app"
+          hdiutil detach "$RUNNER_TEMP/bagli" || hdiutil detach -force "$RUNNER_TEMP/bagli" || true
+          bash packaging/mac_dene.sh "$RUNNER_TEMP/EKLE.app" x86_64 python
+
+  test:
+    if: ${{ !contains(github.event.head_commit.message, '[yalniz-derle]') }}
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.10"
+          cache: pip
+          cache-dependency-path: packaging/mac_kilit.txt
+      - name: Bağımlılıklar (derlemeyle aynı kilit)
+        run: |
+          python -m pip install --no-deps -r packaging/mac_kilit.txt
+          brew install tesseract
+      - name: Testler (dosya dosya)
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          python setup_test_env.py || true
+          python packaging/mac_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mac-test-raporu
+          path: mac_test_raporu.txt
+          if-no-files-found: ignore
+          retention-days: 5
